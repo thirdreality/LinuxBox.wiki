@@ -26,9 +26,12 @@ You can download the deb file from [LinuxBox-Installer](https://github.com/third
 4、When the led's color turn to back, the install procedure is finished.
 If the LinuxBox connect to WIFI AP, the homeassistant will start automatically.
 Normally, You can connect to the LinuxBox to WIFI AP, and start homeassistant manually.
+
+
+
 `nmcli device wifi connect <SSID> password <PSK>`
 
-
+Then start the services:
 ```
 systemctl start home-assistant.service
 systemctl start matter-server.service

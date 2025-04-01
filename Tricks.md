@@ -36,7 +36,7 @@ systemctl start matter-server.service
 <br>
 <img width="400" src="https://github.com/user-attachments/assets/cdb50478-aa8e-424b-8994-c72589a2ae4b" />
 
-
+More information please refer to homeassistant official pages: [OnBoarding](https://www.home-assistant.io/getting-started/onboarding/)
 
 
 # 2、How to fast install Home-Assistant-supervisored on the LinuxBox

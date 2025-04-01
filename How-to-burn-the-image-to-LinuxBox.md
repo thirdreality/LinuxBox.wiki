@@ -78,7 +78,7 @@ Here is a pre-compiled image. If you don't have time to compile the image yourse
 <img width="400" alt="372acd1cb106d1ed63adfdb16bdf881" src="https://github.com/user-attachments/assets/e7197b0b-dd8c-4384-9646-49d71852b0c7" />
 
 
-2.5 Disconnect the "USB burning cable", and press the reset button on "USB Devkit" the reboot the LinuxBox.
+2.5 Disconnect the "USB burning cable", and press the reset button on "USB Devkit" to reboot the LinuxBox.
 
 <img width="400" src="https://github.com/user-attachments/assets/0efa6449-5372-49e5-99c8-9311ed6ac877" />
 

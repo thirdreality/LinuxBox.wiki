@@ -1,0 +1,83 @@
+# 1. preparation
+
+
+## 1.1 Software: USB Burning tool
+<br>
+a) Download and extract the file [Aml_Burn_Tool.zip](https://github.com/thirdreality/HA-Box/releases/download/Assets/Aml_Burn_Tool.zip) 
+<br>
+b) If this is your first time using the tool, click on Setup_Aml_Burn_Tool_V3.1.0.exe to install necessary drivers.
+<br>
+c)Next, navigate to the v2 folder and run Aml_Burn_Tool.exe.
+<br>
+<br>
+
+
+<img width="400" src="https://github.com/user-attachments/assets/01ce3036-5112-47eb-b95e-5a301412fa4a" />
+
+<br>
+
+<img width="400" alt="4368c63836c626d6132a6575918a2d9" src="https://github.com/user-attachments/assets/d198bfad-da61-4aa3-8022-bd2131bf60b1" />
+
+
+## 1.2 Hardware
+
+### a) LinuxBox
+
+<img width="400" alt="1743479545628" src="https://github.com/user-attachments/assets/12cd4c07-c403-4d73-973a-800fcc215a91" />
+
+
+### b) USB Devkit
+
+<img width="400" alt="1743479096162" src="https://github.com/user-attachments/assets/8e9d9d35-4024-4d70-ab44-f8a0bfb8637d" />
+<br>
+<img width="400" alt="1743479165272" src="https://github.com/user-attachments/assets/760e36a1-0042-4224-85aa-59ebdfd72ad7" />
+
+### b） USB burning cable
+
+
+
+<img width="400" src="https://github.com/user-attachments/assets/f51e7015-2fb7-4d11-9524-bf884213aae3" />
+
+### d) pin
+
+
+<img width="400" src="https://github.com/user-attachments/assets/f30df891-c3e3-4bd4-a59d-555d84b0688e" />
+
+
+## 1.3 Firmware image
+
+You can check the document to compile the firmware: [How-to-Compile-firmware](https://github.com/thirdreality/LinuxBox/wiki/How-to-Compile-firmware)
+
+Or consult the support team for the images.
+
+
+## 2 Burning the image to LinuxBox
+
+2.1 Start the USB burning tools and import the image
+
+
+<img width="400" src="https://github.com/user-attachments/assets/1f81d8e5-a22b-4026-aa04-242d439599d8" />
+
+
+2.2 Connect the LinuxBox to 
+
+
+<img width="400" src="https://github.com/user-attachments/assets/3604ebc2-a576-4c46-96a1-d9ea69c84319" />
+
+
+2.3 When the LinuxBox connected to the "USB burning tools", Press the "Start" button to download image to LinuxBox
+
+
+<img width="400" alt="4368c63836c626d6132a6575918a2d9" src="https://github.com/user-attachments/assets/915d959e-3857-4868-a4ed-088bace91c03" />
+
+
+2.4 Wait the application for finish the operation:
+
+<img width="400" alt="372acd1cb106d1ed63adfdb16bdf881" src="https://github.com/user-attachments/assets/e7197b0b-dd8c-4384-9646-49d71852b0c7" />
+
+
+2.5 Disconnect the "USB burning cable", and press the reset button on "USB Devkit" the reboot the LinuxBox
+
+<img width="400" src="https://github.com/user-attachments/assets/0efa6449-5372-49e5-99c8-9311ed6ac877" />
+
+

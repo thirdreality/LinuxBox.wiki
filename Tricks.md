@@ -11,7 +11,9 @@ Thirdreality dev team supply a new way to install home assistant core in 3-4 min
 
 2、copy 3 deb files into the USB Stick.
 
-The deb file is made by the ThirdReality dev team.
+The deb file is made by the ThirdReality dev team. 
+
+You can download the deb file from [LinuxBox-Installer](https://github.com/thirdreality/LinuxBox-Installer/releases/tag/2025.3.4)
 
 <img width="300" src="https://github.com/user-attachments/assets/429af273-530e-4005-a564-296a314cb16b" />
 

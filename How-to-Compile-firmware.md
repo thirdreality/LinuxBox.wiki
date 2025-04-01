@@ -1,7 +1,7 @@
 This page show the procedure how to compile the source code of ThirdRealithy LinuxBox Dev edition:
 
 
-1、download the source code from github
+## 1、download the source code from github
 
 `
 git clone git@github.com:thirdreality/LinuxBox.git
@@ -22,7 +22,8 @@ Here is the similiar log:
 > Updating files: 100% (11012/11012), done.
 >
 
-2、quick way to compile the source code
+
+## 2、quick way to compile the source code
 
 `
 cd LinuxBox; ./make_armbian_for_hubv3.sh
@@ -46,7 +47,8 @@ Here is part of the compile log:
 >
 >
 
-3、custom way to compile the source code
+
+## 3、custom way to compile the source code
 
 `
 ./compile.sh hubv3-images BOARD=${board} BRANCH=current RELEASE=bookworm \
@@ -56,7 +58,8 @@ Here is part of the compile log:
 
 More usage please refer to [Armbian Document](https://docs.armbian.com/Developer-Guide_Overview/)
 
-4、About the output image
+
+## 4、About the output image
 
 `
 LinuxBox/output/images/*.burn.image

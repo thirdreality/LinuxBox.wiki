@@ -18,7 +18,8 @@ The deb file is made by the ThirdReality dev team.
 
 3、insert the USB Stick on the LinuxBox, waiting for the LED turn to green blink
 
-![image](https://github.com/user-attachments/assets/e1844f1b-61bc-4b98-bc8d-1ed9411f84e7)
+<img width="400" src="https://github.com/user-attachments/assets/e1844f1b-61bc-4b98-bc8d-1ed9411f84e7" />
+
 
 4、When the led's color turn to back, the install procedure is finished.
 If the LinuxBox connect to WIFI AP, the homeassistant will start automatically.

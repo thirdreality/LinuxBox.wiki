@@ -2,20 +2,18 @@
 
 
 ## 1.1 Software: USB Burning tool
-<br>
-**a)** Download and extract the file [Aml_Burn_Tool.zip](https://github.com/thirdreality/HA-Box/releases/download/Assets/Aml_Burn_Tool.zip) 
-<br>
-**b)** If this is your first time using the tool, click on Setup_Aml_Burn_Tool_V3.1.0.exe to install necessary drivers.
-<br>
-**c)**Next, navigate to the v2 folder and run Aml_Burn_Tool.exe.
-<br>
-<br>
 
 
+* Download and extract the file [Aml_Burn_Tool.zip](https://github.com/thirdreality/HA-Box/releases/download/Assets/Aml_Burn_Tool.zip) 
+* If this is your first time using the tool, click on Setup_Aml_Burn_Tool_V3.1.0.exe to install necessary drivers.
+* Next, navigate to the v2 folder and run Aml_Burn_Tool.exe.
+
+
+<br>
 <img width="400" src="https://github.com/user-attachments/assets/01ce3036-5112-47eb-b95e-5a301412fa4a" />
 
 <br>
-
+<br>
 <img width="400" alt="4368c63836c626d6132a6575918a2d9" src="https://github.com/user-attachments/assets/d198bfad-da61-4aa3-8022-bd2131bf60b1" />
 
 
@@ -50,22 +48,26 @@ You can check the document to compile the firmware: [How-to-Compile-firmware](ht
 
 Or consult the support team for the images.
 
+Here is a pre-compiled image. If you don't have time to compile the image yourself and don't mind if it's slightly outdated, you can give it a try: 
+
+[linuxbox-image-5.10.235-beta2](https://assets.3reality.com/product/hubv3/Armbian_22.11.0-trunk_Trhubv3_bookworm_current_5.10.235.-beta2-burn.img)
+
 
 ## 2 Burning the image to LinuxBox
 
-2.1 Start the USB burning tools and import the image
+2.1 Start the "USB burning tools" and import the downloaded image.
 
 
 <img width="400" src="https://github.com/user-attachments/assets/1f81d8e5-a22b-4026-aa04-242d439599d8" />
 
 
-2.2 Connect the LinuxBox to 
+2.2 Connect the LinuxBox to "USB burning tools".
 
 
 <img width="400" src="https://github.com/user-attachments/assets/3604ebc2-a576-4c46-96a1-d9ea69c84319" />
 
 
-2.3 When the LinuxBox connected to the "USB burning tools", Press the "Start" button to download image to LinuxBox
+2.3 When the LinuxBox connected to the "USB burning tools", Press the "Start" button to download image to LinuxBox.
 
 
 <img width="400" alt="4368c63836c626d6132a6575918a2d9" src="https://github.com/user-attachments/assets/915d959e-3857-4868-a4ed-088bace91c03" />
@@ -76,7 +78,7 @@ Or consult the support team for the images.
 <img width="400" alt="372acd1cb106d1ed63adfdb16bdf881" src="https://github.com/user-attachments/assets/e7197b0b-dd8c-4384-9646-49d71852b0c7" />
 
 
-2.5 Disconnect the "USB burning cable", and press the reset button on "USB Devkit" the reboot the LinuxBox
+2.5 Disconnect the "USB burning cable", and press the reset button on "USB Devkit" the reboot the LinuxBox.
 
 <img width="400" src="https://github.com/user-attachments/assets/0efa6449-5372-49e5-99c8-9311ed6ac877" />
 

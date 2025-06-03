@@ -4,12 +4,12 @@ Here is the official document of how to install home assistant core on the Linux
 
 Thirdreality dev team supply a new way to install home assistant core in 3-4 minutes.
 
-1、prepare a new empty USB Stick,  format it to fat32.
+## 1、prepare a new empty USB Stick,  format it to fat32.
 
 <img width="200" src="https://github.com/user-attachments/assets/e30f57c6-5bda-4ff2-8ddd-ec3b9be408d5" />
 
 
-2、copy 3 deb files into the USB Stick.
+## 2、copy 3 deb files into the USB Stick.
 
 The deb file is made by the ThirdReality dev team. 
 
@@ -18,12 +18,23 @@ You can download the deb file from [LinuxBox-Installer](https://github.com/third
 <img width="600" src="https://github.com/user-attachments/assets/75f3b2fc-db57-4ddb-93b0-438a0996cf47" />
 
 
-3、insert the USB Stick on the LinuxBox, waiting for the LED turn to green blink
+put them into the Folder <R3Install>
+
+<img width="400" src="https://github.com/user-attachments/assets/b098ad90-d6fb-4907-8b28-3683e11b66ef" />
+
+
+
+
+## 3、insert the USB Stick on the LinuxBox, waiting for the LED turn to green blink
 
 <img width="400" src="https://github.com/user-attachments/assets/e1844f1b-61bc-4b98-bc8d-1ed9411f84e7" />
 
 
-4、When the led's color turn to back, the install procedure is finished.
+
+
+
+## 4、When the led's color turn to back, the install procedure is finished.
+
 If the LinuxBox connect to WIFI AP, the homeassistant will start automatically.
 Normally, You can connect to the LinuxBox to WIFI AP, and start homeassistant manually.
 
@@ -44,7 +55,7 @@ systemctl start matter-server.service
 More information please refer to homeassistant official pages: [OnBoarding](https://www.home-assistant.io/getting-started/onboarding/)
 
 
-# 2、How to fast install Home-Assistant-supervisored on the LinuxBox
+# 2、How to fast install OpenHab on the LinuxBox
 
 To be continue ...
 

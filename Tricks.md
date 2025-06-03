@@ -15,7 +15,8 @@ The deb file is made by the ThirdReality dev team.
 
 You can download the deb file from [LinuxBox-Installer](https://github.com/thirdreality/LinuxBox-Installer)
 
-<img width="600" src="https://github.com/user-attachments/assets/75f3b2fc-db57-4ddb-93b0-438a0996cf47" />
+
+<img width="600" src="https://github.com/user-attachments/assets/75b59979-ab6b-4a85-9e6b-babc1717683e" />
 
 
 put them into the Folder <R3Install>

@@ -19,7 +19,7 @@ You can download the deb file from [LinuxBox-Installer](https://github.com/third
 <img width="600" src="https://github.com/user-attachments/assets/75b59979-ab6b-4a85-9e6b-babc1717683e" />
 
 
-put them into the Folder <R3Install>
+put them into the Folder **R3Install**
 
 <img width="400" src="https://github.com/user-attachments/assets/b098ad90-d6fb-4907-8b28-3683e11b66ef" />
 

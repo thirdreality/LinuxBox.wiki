@@ -2,7 +2,7 @@
 
 Here is the official document of how to install home assistant core on the Linux platform: [install-home-assistant-core-document](https://www.home-assistant.io/installation/linux#install-home-assistant-core)
 
-Thirdreality dev team supply a new way to install home assistant core in 3-4 minutes.
+Thirdreality dev team supply a new way to install home assistant core in 4-5 minutes.
 
 ## 1、prepare a new empty USB Stick,  format it to fat32.
 

@@ -1,5 +1,3 @@
-# LinuxBox Backup/Restore Mechanism User Guide
-
 ## Use Case Scenario
 
 During the use of LinuxBox devices, you may encounter the following situation: your device has numerous applications installed, but due to system upgrades or other reasons, you need to flash the firmware. In traditional scenarios, after flashing, you would need to reinstall and configure all applications one by one, which is a tedious and time-consuming process.

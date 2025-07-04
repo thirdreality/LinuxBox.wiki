@@ -4,7 +4,7 @@
 
 During the use of LinuxBox devices, you may encounter the following situation: your device has numerous applications installed, but due to system upgrades or other reasons, you need to flash the firmware. In traditional scenarios, after flashing, you would need to reinstall and configure all applications one by one, which is a tedious and time-consuming process.
 
-To address this pain point, LinuxBox provides a comprehensive backup/restore mechanism to help users quickly restore the system state before flashing.
+To address this pain point, LinuxBox provides a backup/restore mechanism to help users quickly restore the system state before flashing.
 
 ## Technical Principles
 
@@ -94,7 +94,7 @@ By properly utilizing this mechanism, users can significantly improve system mai
 
 在使用 LinuxBox 设备的过程中，您可能会遇到以下情况：设备上安装了大量应用程序，但由于系统升级或其他原因需要刷机。传统方式下，刷机后需要逐一重新安装和配置所有应用，过程繁琐且耗时。
 
-为了解决这一痛点，LinuxBox 提供了完整的备份/恢复机制，帮助用户快速恢复刷机前的系统状态。
+为了解决这一痛点，LinuxBox 提供了一种备份/恢复机制，帮助用户快速恢复刷机前的系统状态。
 
 ## 技术原理
 

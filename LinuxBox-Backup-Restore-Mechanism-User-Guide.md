@@ -49,6 +49,7 @@ supervisor setting backup
 4. **Execute Flashing Operation**
    - Follow standard procedures to flash LinuxBox firmware
    - Ensure the flashing process is complete and error-free
+<img width="400" alt="4368c63836c626d6132a6575918a2d9" src="https://github.com/user-attachments/assets/d198bfad-da61-4aa3-8022-bd2131bf60b1" />
 
 ### Prepare Recovery Resources
 5. **Prepare Installation Packages**
@@ -129,10 +130,13 @@ LinuxBox 的备份/恢复机制基于以下核心技术：
    - **命令行方式**：使用命令行工具执行备份命令
    - 系统将自动备份应用数据、系统配置和应用状态
 
+<img src="https://github.com/user-attachments/assets/5c459866-1d56-4028-92e3-c51ec97ea92c" width="20%">
+
 ### 系统重装阶段
 4. **执行刷机操作**
    - 按照标准流程对 LinuxBox 进行刷机
    - 确保刷机过程完整且无错误
+<img width="400" alt="4368c63836c626d6132a6575918a2d9" src="https://github.com/user-attachments/assets/d198bfad-da61-4aa3-8022-bd2131bf60b1" />
 
 ### 准备恢复资源
 5. **准备安装包**

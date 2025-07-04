@@ -37,15 +37,15 @@ LinuxBox's backup/restore mechanism is based on the following core technologies:
 3. **Start Backup Program**
    - **GUI Method**: Launch the backup function through LinuxBox application
    - **Command Line Method**: Execute backup commands using command line tools
-   - The system will automatically backup application data, system configurations, and application states
-
 
 `
 supervisor setting backup
 `
 
+   - The system will automatically backup application data, system configurations, and application states
 
 <img src="https://github.com/user-attachments/assets/5c459866-1d56-4028-92e3-c51ec97ea92c" width="20%">
+
 
 ### System Reinstallation Phase
 4. **Execute Flashing Operation**
@@ -58,6 +58,8 @@ supervisor setting backup
    - Ensure all necessary dependency packages are ready
 
 <img src="https://github.com/user-attachments/assets/d4d54b0b-8c25-4c62-96a0-e85d3c7cb6d3" width="20%">
+<img src="https://github.com/user-attachments/assets/7f7f31bf-f672-46ea-b702-8d420eb35b8c" width="20%">
+<img src="https://github.com/user-attachments/assets/60567cdf-5f89-4796-b1a9-f7cfffdd5047" width="20%">
 
 ### Recovery Phase
 6. **Automatic Recovery**
@@ -138,6 +140,10 @@ LinuxBox 的备份/恢复机制基于以下核心技术：
 5. **准备安装包**
    - 将需要安装的 .deb 软件包放入 USB 设备
    - 确保所有必要的依赖包都已准备就绪
+
+<img src="https://github.com/user-attachments/assets/d4d54b0b-8c25-4c62-96a0-e85d3c7cb6d3" width="20%">
+<img src="https://github.com/user-attachments/assets/7f7f31bf-f672-46ea-b702-8d420eb35b8c" width="20%">
+<img src="https://github.com/user-attachments/assets/60567cdf-5f89-4796-b1a9-f7cfffdd5047" width="20%">
 
 ### 恢复阶段
 6. **自动恢复**

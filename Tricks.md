@@ -9,14 +9,14 @@ Thirdreality dev team supply a new way to install home assistant core in 4-5 min
 <img width="200" src="https://github.com/user-attachments/assets/e30f57c6-5bda-4ff2-8ddd-ec3b9be408d5" />
 
 
-## 2、copy 3 deb files into the USB Stick.
+## 2、copy 5 deb files into the USB Stick.
 
 The deb file is made by the ThirdReality dev team. 
 
 You can download the deb file from [LinuxBox-Installer](https://github.com/thirdreality/LinuxBox-Installer)
 
 
-<img width="600" src="https://github.com/user-attachments/assets/75b59979-ab6b-4a85-9e6b-babc1717683e" />
+<img width="400" src="https://github.com/user-attachments/assets/24c034fc-f047-4de0-897a-d221f064f9df" />
 
 
 put them into the Folder **R3Install**
@@ -31,15 +31,18 @@ put them into the Folder **R3Install**
 <img width="400" src="https://github.com/user-attachments/assets/e1844f1b-61bc-4b98-bc8d-1ed9411f84e7" />
 
 
-
-
-
 ## 4、When the led's color turn to back, the install procedure is finished.
 
 If the LinuxBox connect to WIFI AP, the homeassistant will start automatically.
 Normally, You can connect to the LinuxBox to WIFI AP, and start homeassistant manually.
 
 
+You can connect the LinuxBox by the open source mobile application:  [LinuxBox Finder App](https://github.com/thirdreality/LinuxBox_Finder)
+
+<img width="300" src="https://github.com/user-attachments/assets/49b4a8db-d89b-4339-97c0-91660248bab2" />
+
+
+Or by a terminal command:
 
 `nmcli device wifi connect <SSID> password <PSK>`
 

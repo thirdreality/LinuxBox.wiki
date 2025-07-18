@@ -154,13 +154,15 @@ Note: Adding Matter on Thread devices is relatively complex. The operations in t
 ## 4.2 Tricks: Add Matter on Thread Device via WebView
 This is not a standard method and may not work for all Matter devices. If adding fails, you can retry once. If it fails again, you should use the Home Assistant App. If possible, contact the Matter device manufacturer for technical support.
 
+## 4.1 Add via Home Assistant App
+
 - Make sure the LinuxBox is connected to the network and you know its IP address.
 - In your browser, enter `http://<ip_address>:8123` to access Home Assistant.
-- In the app, go to `the top left menu → Setting → Device & Service → Thread → CONFIGURE → Click the exclamation mark on "Preferred network" ` → Copy the string next to "Active dataset TLVs:" for later use.
+- In the app, go to `the top left menu → Setting → Device & Service → Thread → CONFIGURE → Click the exclamation mark on "Preferred network" ` → `COPY` the string next to "Active dataset TLVs:" for later use.
 - In your browser, enter `http://<ip_address>:5580` to access the Python Matter Server.
 - In the Python Matter Server, click the "Commission node" button.
 - In the dialog, click "Commission new Thread device".
-- For the first operation, you need to enter the current Thread dataset of the LinuxBox and click "Set Thread Dataset".
+- For the first operation, you need to `PASTE` the current Thread dataset of the LinuxBox and click "Set Thread Dataset".
 - According to the Matter device’s instructions, put the device into pairing mode.
 - Enter the Matter device’s manual code and click "Commission".
 - Wait for the commissioning to complete.

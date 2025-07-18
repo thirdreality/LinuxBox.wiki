@@ -87,7 +87,7 @@ There are also two main approaches to adding Zigbee devices:
 ### 2.1.2 Using the Home Assistant App
 - The app can automatically discover Home Assistant IP addresses on the local network.
 - If you have previously connected to another Home Assistant, it is recommended to delete the old configuration before adding a new one.
-- In the app, click the top left menu → Setting → Device & Service → Add Integration, type "zha" in the Select brand dialog, and add the Zigbee device.
+- In the app, click the `top left menu → Setting → Device & Service → Add Integration`, type "zha" in the Select brand dialog, and add the Zigbee device.
 - Follow the instructions for your specific Zigbee device to complete the pairing process on the device itself.
 
 <img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/8844e4b6-0d06-4703-bf08-65ef05ad867f" />
@@ -95,6 +95,75 @@ There are also two main approaches to adding Zigbee devices:
 <img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/85c62d56-cc27-41ff-a51d-a23ac28558f8" />
 <img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/9452c87b-e96a-4412-b8f9-128f1a47e833" />
 
+
+
+## 2.2 Zigbee2MQTT Method
+### 2.2.1 Using a Web Browser
+Before operating Zigbee devices, make sure the LinuxBox is connected to the network and you know the Zigbee device's IP address.
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/bb827049-053f-4c47-90a5-a686a3ae7c30" />
+
+### 2.2.2 Using the Home Assistant App
+Unlike the web browser method, the app can automatically discover Home Assistant IP addresses on the local network.
+
+<img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/9dddb62b-a8a4-480d-a6da-2ccd083e57f4" />
+
+
+# 3. How to Add a Matter over WiFi Device to LinuxBox
+Currently, Matter over WiFi devices can be added via the Home Assistant App.
+
+## 3.1 Add via Home Assistant App
+- The app can automatically discover Home Assistant IP addresses on the local network.
+- If you have previously connected to another Home Assistant, it is recommended to delete the old configuration before adding a new one.
+- In the app, go to `the top left menu → Setting → Device & Service → Add Integration → Add Matter device → "No, it's new" `
+- According to the Matter device’s instructions, put the device into pairing mode.
+- Choose "Open Camera here" or "Setup without QR code" to add the Matter device’s QR code or manual code.
+- Follow the app prompts to complete device addition.
+
+## 3.2 Tricks: Add Matter on WiFi Device via WebView
+This is not a standard method and may not work for all Matter devices. If adding fails, you can retry once. If it fails again, you should use the Home Assistant App.
+- Make sure the LinuxBox is connected to the network and you know its IP address.
+- In your browser, enter `http://<ip_address>:5580` to access the Python Matter Server.
+- In the Python Matter Server, click the "Commission node" button.
+- In the dialog, click "Commission new WiFi device".
+- For the first operation, you need to enter the SSID and password of the WiFi where the LinuxBox is located.
+- According to the Matter device’s instructions, put the device into pairing mode.
+- Enter the Matter device’s manual code and click "Commission".
+- Wait for the commissioning to complete.
+
+
+# 4. How to Add a Matter on Thread Device to LinuxBox
+Note: Adding Matter on Thread devices is relatively complex. The operations in the Companion App on Android phones are especially important—do not skip them!
+- The app can automatically discover Home Assistant IP addresses on the local network.
+- If you have previously connected to another Home Assistant, it is recommended to delete the old configuration before adding a new one.
+- For Android phones, in the app, go to `the top left menu → Companion App → Troubleshooting → Sync Thread credentials`, and complete the sync.
+- In the app, go to `the top left menu → Setting → Device & Service → Add Integration → Add Matter device → "No, it's new" `
+- Before proceeding, it is recommended to follow the Matter device’s instructions to put it into pairing mode.
+- Choose "Open Camera here" or "Setup without QR code" to add the Matter device’s QR code or manual code.
+- Follow the app prompts to complete device addition.
+
+<img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/4b577a80-1ffd-42d2-bc97-c33f6317bd39" />
+
+<img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/2b64a674-fcda-48b7-b6ec-ac512a784fe4" />
+
+<img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/5f077feb-d69a-4b19-8ac4-72e69bd9e018" />
+
+<img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/2d733aca-14cd-4b7f-bad1-4523b972258c" />
+
+
+## 4.2 Tricks: Add Matter on Thread Device via WebView
+This is not a standard method and may not work for all Matter devices. If adding fails, you can retry once. If it fails again, you should use the Home Assistant App. If possible, contact the Matter device manufacturer for technical support.
+
+- Make sure the LinuxBox is connected to the network and you know its IP address.
+- In your browser, enter `http://<ip_address>:8123` to access Home Assistant.
+- In the app, go to `the top left menu → Setting → Device & Service → Thread → CONFIGURE → Click the exclamation mark on "Preferred network" ` → Copy the string next to "Active dataset TLVs:" for later use.
+- In your browser, enter `http://<ip_address>:5580` to access the Python Matter Server.
+- In the Python Matter Server, click the "Commission node" button.
+- In the dialog, click "Commission new Thread device".
+- For the first operation, you need to enter the current Thread dataset of the LinuxBox and click "Set Thread Dataset".
+- According to the Matter device’s instructions, put the device into pairing mode.
+- Enter the Matter device’s manual code and click "Commission".
+- Wait for the commissioning to complete.
 
 
 

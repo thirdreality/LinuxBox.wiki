@@ -91,4 +91,12 @@ Here is a pre-compiled image. If you don't have time to compile the image yourse
 
 <img width="400" src="https://github.com/user-attachments/assets/0efa6449-5372-49e5-99c8-9311ed6ac877" />
 
+## 3. Flash the zigbee & thread board
 
+In general, LinuxBox devices are shipped with the zigbee & thread firmware pre-installed, so users `do not need` to worry about flashing this themselves.<br>
+
+This section simply provides a flashing reference, in case developers need to quickly re-flash the zigbee & thread firmware when using other custom images.
+<br>
+for more information, please refer to:  
+
+[How to flash the zigbee&thread board](https://github.com/thirdreality/LinuxBox/wiki/How-to-flash-the-zigbee-thread-board)

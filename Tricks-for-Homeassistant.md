@@ -59,8 +59,42 @@ systemctl start matter-server.service
 More information please refer to homeassistant official pages: [OnBoarding](https://www.home-assistant.io/getting-started/onboarding/)
 
 
-# 2、How to fast install OpenHab on the LinuxBox
+# 2. How to Add a Zigbee Device to LinuxBox
 
-To be continue ...
+There are two main ways to support the Zigbee protocol in Home Assistant:
+
+- ZHA method
+- Zigbee2MQTT method
+
+There are also two main approaches to adding Zigbee devices:
+
+- Using a web browser (WebView)
+- Using the Home Assistant App
+
+## 2.1 ZHA Method
+### 2.1.1 Using a Web Browser
+- Ensure the LinuxBox is connected to the network and you know the Zigbee device's IP address.
+- Enter `http://<ip_address>:8123` in your browser to access Home Assistant.
+- On the Home Assistant homepage, click `Setting → Device & Service → Add Integration`, type "zha" in the Select brand dialog, and then add the Zigbee device.
+- Follow the instructions for your specific Zigbee device to complete the pairing process on the device itself.
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/cbf5ba93-80a4-4328-8c3c-0e0c34fcedc0" />
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/1d81dcb7-2c1b-4bda-b524-c085697557ea" />
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/750fddd0-d293-41fb-af30-cd18e6ba7737" />
+
+### 2.1.2 Using the Home Assistant App
+- The app can automatically discover Home Assistant IP addresses on the local network.
+- If you have previously connected to another Home Assistant, it is recommended to delete the old configuration before adding a new one.
+- In the app, click the top left menu → Setting → Device & Service → Add Integration, type "zha" in the Select brand dialog, and add the Zigbee device.
+- Follow the instructions for your specific Zigbee device to complete the pairing process on the device itself.
+
+<img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/8844e4b6-0d06-4703-bf08-65ef05ad867f" />
+<img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/85037b7b-4960-495d-ae8c-5bebd04794e8" />
+<img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/85c62d56-cc27-41ff-a51d-a23ac28558f8" />
+<img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/9452c87b-e96a-4412-b8f9-128f1a47e833" />
+
+
 
 

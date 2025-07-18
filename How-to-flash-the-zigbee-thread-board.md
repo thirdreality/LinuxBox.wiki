@@ -6,9 +6,10 @@ This section is for flashing the firmware of Zigbee/Thread sub-board modules. Th
 
 ## Prerequisites
 
-To avoid device occupation and port conflicts, you must stop all related software during the flashing process.
+To avoid device occupation and port conflicts, you must stop all related software during the flashing process.<br>
 It is recommended to perform the operations in this section after the LinuxBox has finished flashing or after performing a Factory reset.
 
+For more information about `how to burn the image to LinuxBox`, please refer to: [How to burn the image to LinuxBox](https://github.com/thirdreality/LinuxBox/wiki/How-to-burn-the-image-to-LinuxBox)
 
 ## Steps
 

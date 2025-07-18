@@ -20,7 +20,7 @@
 <br>
 <br>
 
-<**Optional**> Optional: If you are a developer, we recommend downloading [MobaXterm](https://mobaxterm.mobatek.net/) 
+<**Optional**> If you are a developer, we recommend downloading [MobaXterm](https://mobaxterm.mobatek.net/) 
 
 <br>
 

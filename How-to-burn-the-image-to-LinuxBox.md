@@ -17,6 +17,17 @@
 <img width="400" alt="4368c63836c626d6132a6575918a2d9" src="https://github.com/user-attachments/assets/d198bfad-da61-4aa3-8022-bd2131bf60b1" />
 
 
+<br>
+<br>
+
+<**Optional**> Optional: If you are a developer, we recommend downloading [MobaXterm](https://mobaxterm.mobatek.net/) 
+
+<br>
+
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/13b780d0-8cfc-447c-99d1-72b7ec2aeca9" />
+
+<br>
+
 ## 1.2 Hardware
 
 ### a) LinuxBox
@@ -30,9 +41,7 @@
 <br>
 <img width="400" alt="1743479165272" src="https://github.com/user-attachments/assets/760e36a1-0042-4224-85aa-59ebdfd72ad7" />
 
-### b） USB burning cable
-
-
+### b) USB burning cable
 
 <img width="400" src="https://github.com/user-attachments/assets/f51e7015-2fb7-4d11-9524-bf884213aae3" />
 
@@ -50,10 +59,10 @@ Or consult the support team for the images.
 
 Here is a pre-compiled image. If you don't have time to compile the image yourself and don't mind if it's slightly outdated, you can give it a try: 
 
-[linuxbox-image-5.10.235-beta2](https://assets.3reality.com/product/hubv3/Armbian_22.11.0-trunk_Trhubv3_bookworm_current_5.10.235.-beta2-burn.img)
+[linuxbox-image-5.10.239-v1.0.0.img](https://assets.3reality.com/product/hubv3/Armbian_22.11.0-trunk_Trhubv3_bookworm_current_5.10.239_v1.0.0.img)
 
 
-## 2 Burning the image to LinuxBox
+## 2. Burning the image to LinuxBox
 
 2.1 Start the "USB burning tools" and import the downloaded image.
 

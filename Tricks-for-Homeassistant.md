@@ -4,12 +4,12 @@ Here is the official document of how to install home assistant core on the Linux
 
 Thirdreality dev team supply a new way to install home assistant core in 4-5 minutes.
 
-## 1、prepare a new empty USB Stick,  format it to fat32.
+## 1.1、prepare a new empty USB Stick,  format it to fat32.
 
 <img width="200" src="https://github.com/user-attachments/assets/e30f57c6-5bda-4ff2-8ddd-ec3b9be408d5" />
 
 
-## 2、copy 5 deb files into the USB Stick.
+## 1.2、copy 5 deb files into the USB Stick.
 
 The deb file is made by the ThirdReality dev team. 
 
@@ -26,12 +26,12 @@ put them into the Folder **R3Install**
 
 
 
-## 3、insert the USB Stick on the LinuxBox, waiting for the LED turn to green blink
+## 1.3、insert the USB Stick on the LinuxBox, waiting for the LED turn to green blink
 
 <img width="400" src="https://github.com/user-attachments/assets/e1844f1b-61bc-4b98-bc8d-1ed9411f84e7" />
 
 
-## 4、When the led's color turn to back, the install procedure is finished.
+## 1.4、When the led's color turn to back, the install procedure is finished.
 
 If the LinuxBox connect to WIFI AP, the homeassistant will start automatically.
 Normally, You can connect to the LinuxBox to WIFI AP, and start homeassistant manually.

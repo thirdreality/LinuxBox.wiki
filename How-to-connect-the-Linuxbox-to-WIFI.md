@@ -23,7 +23,6 @@ Download and install the app from your device’s app store.
 
 <img width="240" alt="image" src="https://github.com/user-attachments/assets/67c50820-b855-4f84-a83b-233fc7a2552c" />
 
-(Yellow LED = Pairing Mode)  
 
 ### Step 3: Launch 3R-Install.app
 
@@ -93,7 +92,6 @@ A4: LED Status:
 
 <img width="240" alt="image" src="https://github.com/user-attachments/assets/67c50820-b855-4f84-a83b-233fc7a2552c" />
 
-(Yellow LED = Pairing Mode)  
 
 
 2. Open LinuxBox Finder App, search for the device, and select the target.

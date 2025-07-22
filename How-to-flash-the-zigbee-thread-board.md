@@ -3,10 +3,12 @@
 
 This section is for flashing the firmware of Zigbee/Thread sub-board modules. The process is expected to take 5-6 minutes.
 
+> ⚠️ Note: Typically, LinuxBox devices come with firmware pre-flashed from the factory. Before performing sub-board flashing operations, please confirm that these operations are **necessary**.
 
 ## Prerequisites
 
 To avoid device occupation and port conflicts, you must stop all related software during the flashing process.<br>
+
 It is recommended to perform the operations in this section after the LinuxBox has finished flashing or after performing a Factory reset.
 
 For more information about `how to burn the image to LinuxBox`, please refer to: [How to burn the image to LinuxBox](https://github.com/thirdreality/LinuxBox/wiki/How-to-burn-the-image-to-LinuxBox)
@@ -15,14 +17,21 @@ For more information about `how to burn the image to LinuxBox`, please refer to:
 
 For production convenience, the latest LinuxBox firmware comes pre-installed with all the software required for flashing BL706/702. No additional downloads are needed.
 
+> ⚠️ Important Warning: Do not power off during the flashing process, as this may cause device damage.
 
 ### Zigbee Module Flash Command
 ```bash
+# flash: flashing operation
+# zigbee/thread: target protocol type
+
 cd /lib/firmware/bl706/; ./bl706_func.sh flash zigbee
 ```
 
 ### Thread Module Flash Command
 ```bash
+# flash: flashing operation
+# zigbee/thread: target protocol type
+
 cd /lib/firmware/bl706/; ./bl706_func.sh flash thread
 ```
 

@@ -55,8 +55,12 @@ systemctl start matter-server.service
 <br>
 <img width="400" src="https://github.com/user-attachments/assets/cdb50478-aa8e-424b-8994-c72589a2ae4b" />
 
+> Note: The default credentials are:
+> - **Username:** `root`
+> - **Password:** `shushi16888`
+>
+> If you are using a USB Debug board for direct connection, no username or password is required. These credentials are only needed when connecting via SSH remote login.
 
-If the LinuxBox connected to WIFI AP, the homeassistant will start automatically.
 More information please refer to homeassistant official pages: [OnBoarding](https://www.home-assistant.io/getting-started/onboarding/)
 
 

@@ -3,9 +3,9 @@
 
 Problem: LinuxBox has no Ethernet port. How do you connect it to a network?  
 
-## 1. Overview: Wi-Fi Setup with 3R-Install.app
+## 1. Overview: Wi-Fi Setup with 3R-Installer.app
 
-Use the ​​3R-Install.app​​ (available for Android/iOS) to configure LinuxBox’s Wi-Fi settings.
+Use the ​​3R-Installer.app​​ (available for Android/iOS) to configure LinuxBox’s Wi-Fi settings.
 - Download links:
   - [Android(Google Play)](https://play.google.com/store/search?q=3r-installer&c=apps)
   - [IOS(App Store)](https://apps.apple.com/us/app/3r-installer/id6464381752)
@@ -13,7 +13,7 @@ Use the ​​3R-Install.app​​ (available for Android/iOS) to configure Linu
 
 ## 2. Step-by-Step Setup Guide
 
-### Step 1: Install 3R-Install.app
+### Step 1: Install 3R-Installer.app
 Download and install the app from your device’s app store.  
 
 ### Step 2: Put LinuxBox into Pairing Mode
@@ -24,7 +24,7 @@ Download and install the app from your device’s app store.
 <img width="240" alt="image" src="https://github.com/user-attachments/assets/67c50820-b855-4f84-a83b-233fc7a2552c" />
 
 
-### Step 3: Launch 3R-Install.app
+### Step 3: Launch 3R-Installer.app
 
 - Enable Bluetooth on your phone.  
 - Open the app and wait for it to detect LinuxBox (device name: 3RHUB-XXX).  

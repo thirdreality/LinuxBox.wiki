@@ -42,7 +42,10 @@ Download and install the app from your device’s app store.
 ### Step 4: Configure Wi-Fi
 
 - 1. Enter the Wi-Fi password.  
-- 2. Tap Send to push the configuration to LinuxBox.  
+- 2. Tap 'Continue' to push the configuration to LinuxBox.  
+
+<img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/be0dedc4-e4cd-4dff-904a-e1fb99435ca7" />
+
 
 ### Step 5: Verify Connection
 
@@ -104,6 +107,10 @@ A4: LED Status:
 <img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/4cc0263c-eb47-4d40-bd04-f5c8c81b206c" />
 
 <img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/14ad3e0f-9321-4623-8bfb-bc6b573ebfff" />
+
+<img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/00a737d2-d382-4c4b-93cf-9bb79a2a68c6" />
+
+
 
 > Note: For best results, connect the LinuxBox Finder App to the same local network. If configuration fails, please try again after the LinuxBox exits fast blinking mode, or restart the device.
 

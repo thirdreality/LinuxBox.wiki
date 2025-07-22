@@ -36,11 +36,7 @@ put them into the Folder **R3Install**
 
 ## 1.4、When the led's color turn to back, the install procedure is finished.
 
-If the LinuxBox connect to WIFI AP, the homeassistant will start automatically.
-Normally, You can connect to the LinuxBox to WIFI AP, and start homeassistant manually.
-
-
-You can connect the LinuxBox by 3R-Installer.app: [How-to-connect-the-Linuxbox-to-WIFI](https://github.com/thirdreality/LinuxBox/wiki/How-to-connect-the-Linuxbox-to-WIFI)
+You can connect the LinuxBox to WIFI by 3R-Installer.app: [How-to-connect-the-Linuxbox-to-WIFI](https://github.com/thirdreality/LinuxBox/wiki/How-to-connect-the-Linuxbox-to-WIFI)
 
 <img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/89ee81ab-2a33-4bbf-aa02-bd07726ce365" />
 
@@ -59,6 +55,8 @@ systemctl start matter-server.service
 <br>
 <img width="400" src="https://github.com/user-attachments/assets/cdb50478-aa8e-424b-8994-c72589a2ae4b" />
 
+
+If the LinuxBox connected to WIFI AP, the homeassistant will start automatically.
 More information please refer to homeassistant official pages: [OnBoarding](https://www.home-assistant.io/getting-started/onboarding/)
 
 
@@ -91,11 +89,13 @@ There are also two main approaches to adding Zigbee devices:
 - The app can automatically discover Home Assistant IP addresses on the local network.
 - If you have previously connected to another Home Assistant, it is recommended to delete the old configuration before adding a new one.
 - In the app, click the `the top left menu icon → Setting → Device & Service → Add Integration`, type "zha" in the Select brand dialog, and add the Zigbee device.
-- Follow the instructions for your specific Zigbee device to complete the pairing process on the device itself.
 
 <img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/8844e4b6-0d06-4703-bf08-65ef05ad867f" />
 <img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/85037b7b-4960-495d-ae8c-5bebd04794e8" />
 <img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/85c62d56-cc27-41ff-a51d-a23ac28558f8" />
+
+- Follow the instructions for your specific Zigbee device to complete the pairing process on the device itself.
+
 <img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/9452c87b-e96a-4412-b8f9-128f1a47e833" />
 
 
@@ -157,6 +157,8 @@ Note: Adding Matter on Thread devices is relatively complex. The operations in t
 <img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/4b577a80-1ffd-42d2-bc97-c33f6317bd39" />
 
 <img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/2b64a674-fcda-48b7-b6ec-ac512a784fe4" />
+
+<br>
 
 <img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/5f077feb-d69a-4b19-8ac4-72e69bd9e018" />
 

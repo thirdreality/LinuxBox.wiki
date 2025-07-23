@@ -40,6 +40,11 @@ You can connect the LinuxBox to WIFI by 3R-Installer.app: [How-to-connect-the-Li
 
 <img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/89ee81ab-2a33-4bbf-aa02-bd07726ce365" />
 
+> ⚠️ Note: If USB software installation and WiFi setup are done sequentially, it is recommended to reboot the device.
+
+
+***
+
 
 Or by a terminal command:
 

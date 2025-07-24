@@ -1,7 +1,10 @@
 This page show the procedure how to compile the source code of ThirdRealithy LinuxBox Dev edition:
 
 
+
 ## 1、download the source code from github
+
+Supported OS: Debian 12, Ubuntu 22.04
 
 `
 git clone git@github.com:thirdreality/LinuxBox.git

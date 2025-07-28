@@ -2,9 +2,9 @@
 
 As everyone has discovered, the Third Reality team provides a quick installation method for zigbee2mqtt in the Linux Installer project. At the same time, we also provide the ability to switch between two different Zigbee software modes: ZHA and Z2M.
 
-## Zigbee Software Mode Introduction
+## 1. Zigbee Software Mode Introduction
 
-### ZHA Mode (Zigbee Home Automation)
+### 1.1 ZHA Mode (Zigbee Home Automation)
 ZHA mode is Home Assistant's built-in Zigbee integration solution and is the default software mode during installation.
 
 **Features:**
@@ -20,7 +20,7 @@ ZHA mode is Home Assistant's built-in Zigbee integration solution and is the def
 - Scenarios primarily using common Zigbee devices
 - Standard Zigbee Home Automation protocol devices
 
-### Z2M Mode (Zigbee2MQTT)
+### 1.2 Z2M Mode (Zigbee2MQTT)
 Z2M mode implements Zigbee device management by installing additional zigbee2mqtt services, while also requiring the installation of mosquitto MQTT broker service.
 
 **Features:**
@@ -38,7 +38,7 @@ Z2M mode implements Zigbee device management by installing additional zigbee2mqt
 - Complex environments using Zigbee devices from multiple manufacturers
 - Scenarios requiring custom device configuration
 
-## Switching Methods
+## 2. Switching Methods
 
 ### Method 1: Using 3R-Installer.app (Recommended)
 
@@ -86,7 +86,7 @@ Reference link: [How to connect LinuxBox to WiFi](https://github.com/thirdrealit
 
 > **Warning:** Please ensure you are very familiar with the system and clearly understand the effects and possible results of the commands you execute.
 
-## Mode Switching Considerations
+## 3. Mode Switching Considerations
 
 ### Pre-switching Preparation
 1. **Backup Configuration**: It is recommended to backup the current Home Assistant configuration before switching
@@ -98,7 +98,7 @@ Reference link: [How to connect LinuxBox to WiFi](https://github.com/thirdrealit
 2. **Check Device Status**: Verify that all devices are working normally
 3. **Update Automations**: If you use Zigbee-related automations, you may need to update the configuration
 
-## Troubleshooting
+## 4. Troubleshooting
 
 ### Common Issues
 
@@ -125,9 +125,5 @@ If you encounter problems that cannot be resolved, please:
 1. Check Home Assistant logs for detailed error information
 2. Visit the Third Reality official forum for help
 3. Contact the technical support team
-
-## Summary
-
-Choosing the appropriate Zigbee software mode is crucial for building a stable and efficient smart home system. ZHA mode is suitable for simple scenarios and beginners, while Z2M mode is more suitable for complex networks and advanced users. Regardless of which mode you choose, it is recommended to make a decision based on a thorough understanding of its characteristics and avoid frequent switching.
 
 

@@ -12,5 +12,6 @@
 * Pre-Installed Packages: Can be pre-installed with one of three packages: HomeAssistant (Core + Matter), Zigbee2MQTT, or OpenHab. By default, the device includes Home Assistant. With USB storage support, customers can easily download and install one of the three packages in minutes.
 
 * OTA Updates: System-level OTA updates are supported by the device, while app level OTA updates are managed separately by each application.
-Third Reality App: Assists customers in configuring the network and installing oneof the pre-configured packages.
+
+* Third Reality App: Assists customers in configuring the network and installing one of the pre-configured packages.
 

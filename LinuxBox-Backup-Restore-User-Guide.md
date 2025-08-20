@@ -116,6 +116,51 @@ If multiple backup files exist, it will select the latest one for restore operat
 - Do not disconnect the USB device during backup and restore processes
 - It is recommended to perform regular backups to ensure data security
 
+
+## Troubleshooting
+
+During backup/restore, issues may occur due to the following special cases:
+- Updating the sub-board firmware using `board_firmware.deb`
+- Restoring a backup from this device onto a different device
+
+Here are the fixes:
+
+### ZHA Issue
+When this happens, go to Settings and you will see a new Home Assistant repair issue: "Zigbee network settings have changed".
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/c03e0bb8-1492-48a9-a32c-6569730f5d91" />
+
+Click the issue and select "Restore backup (recommended)".
+Then follow the on-screen prompts to proceed.
+
+
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/626aa2e7-5056-4285-a796-6a04b926af76" />
+
+
+### Zigbee2MQTT Issue
+
+On the Dashboard, you may see two "Zigbee2MQTT Bridge" entries. Click the greyed-out, unavailable one and delete it as prompted.
+
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/6fbf04f4-26fc-4bfc-94ac-22bc137f25bd" />
+
+### Thread Issue
+
+Go to Settings > Thread > Configuration. If Preferred network is empty, select OpenThread from the list, then click:
+- Add to preferred network
+- Use route for Android+IOS credentials
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/f76ee57d-df68-4c17-a5c2-4ff6155d660e" />
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/fa74d092-7f59-4932-8b46-553c09811c75" />
+
+
+### Bluetooth Issue
+
+Under "Needs attention", click Delete.
+
+In the "Discovered" card, click Add and follow the prompts.
+
+<img width="450" alt="image" src="https://github.com/user-attachments/assets/e56bf6b7-008f-48f5-b9e0-fd5db89b3ca0" />
+
+
 ## Technical Advantages
 
 LinuxBox's backup/restore mechanism has the following advantages:
@@ -125,3 +170,4 @@ LinuxBox's backup/restore mechanism has the following advantages:
 - **Flexibility**: Supports multiple backup and restore methods
 
 By properly utilizing this mechanism, users can significantly improve system maintenance efficiency and reduce the workload of reconfiguration.
+

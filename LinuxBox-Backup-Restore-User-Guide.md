@@ -168,7 +168,7 @@ Go to Settings > Thread > Configuration. If Preferred network is empty, select O
 
 ### Bluetooth Issue
 
-Under "Needs attention", click Delete.
+Under "Needs attention", click Delete from the dot menu.
 
 In the "Discovered" card, click Add and follow the prompts.
 

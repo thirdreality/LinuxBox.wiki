@@ -31,6 +31,13 @@ LinuxBox's backup/restore mechanism is based on the following core technologies:
 - If you want silent backup data, you can create a directory `R3Backup` in the USB drive in advance
 - And create an empty file named `.enable-backup` under the `R3Backup` directory. This file will be automatically deleted after the backup is completed
 
+```
+/mnt
+└── R3Backup
+    └── .enable-backup
+```
+
+
 ### Backup Phase
 
 3. **Connect Device**
@@ -65,6 +72,7 @@ supervisor setting backup
 6. **Execute Flashing Operation**
 - If you need to flash Linuxbox for upgrade, follow the standard process to flash LinuxBox
 - Ensure the flashing process is complete and error-free
+
 <img width="400" alt="4368c63836c626d6132a6575918a2d9" src="https://github.com/user-attachments/assets/d198bfad-da61-4aa3-8022-bd2131bf60b1" />
 
 - If you need to factory reset LinuxBox, you can use ​3R-Installer.app operation, or call `/lib/armbian/factory-reset.sh` through commands to complete
@@ -141,6 +149,7 @@ Here are the fixes:
 
 ### ZHA Issue
 When this happens, go to Settings and you will see a new Home Assistant repair issue: "Zigbee network settings have changed".
+
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/c03e0bb8-1492-48a9-a32c-6569730f5d91" />
 
 Click the issue and select "Restore backup (recommended)".

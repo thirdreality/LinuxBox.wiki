@@ -120,8 +120,8 @@ If multiple backup files exist, it will select the latest one for restore operat
 ## Troubleshooting
 
 During backup/restore, issues may occur due to the following special cases:
-- Updating the sub-board firmware using `board_firmware.deb`
-- Restoring a backup from this device onto a different device
+- Updating the zigbee/thread board firmware using `board_firmware.deb`;
+- Restoring a backup from this device onto another different device;
 
 Here are the fixes:
 

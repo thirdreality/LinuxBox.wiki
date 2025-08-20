@@ -61,7 +61,7 @@ LinuxBox/output/images/*.burn.image
 
 Here is a pre-compiled image. If you don't have time to compile the image yourself and don't mind if it's slightly outdated, you can give it a try: 
 
-[linuxbox-image-5.10.239-v1.0.0](https://assets.3reality.com/product/hubv3/Armbian_22.11.0-trunk_Trhubv3_bookworm_current_5.10.239_v1.0.0.img)
+[linuxbox-image-5.10.239-5.10.240.v1.04.01.05](https://assets.3reality.com/product/hubv3/Armbian_22.11.0-trunk_Trhubv3_bookworm_current_5.10.240.v1.04.01.05.img)
 
 
 Thank you!

@@ -44,11 +44,11 @@ LinuxBox's backup/restore mechanism is based on the following core technologies:
 
 - **Graphical Interface Method**: Launch the backup function through the ​​3R-Installer.app application
 
-<img width="300" alt="680289a89f42786f070d56de3a68cc93" src="https://github.com/user-attachments/assets/bdc60f8d-ecd9-44a3-8625-0cd1f44727a6" />
+<img width="240" alt="680289a89f42786f070d56de3a68cc93" src="https://github.com/user-attachments/assets/bdc60f8d-ecd9-44a3-8625-0cd1f44727a6" />
 
-<img width="300" alt="7ba3f844ccf23289a62c088d45c09597" src="https://github.com/user-attachments/assets/2b1f600d-7042-4b8f-a084-a58182d091d1" />
+<img width="240" alt="7ba3f844ccf23289a62c088d45c09597" src="https://github.com/user-attachments/assets/2b1f600d-7042-4b8f-a084-a58182d091d1" />
 
-<img width="300" alt="a55a9e136c96ad405af163de6b1879d5" src="https://github.com/user-attachments/assets/2c577bd7-e5ba-450e-b4a0-bbe275b33bd5" />
+<img width="240" alt="a55a9e136c96ad405af163de6b1879d5" src="https://github.com/user-attachments/assets/2c577bd7-e5ba-450e-b4a0-bbe275b33bd5" />
 
 
 - **Command Line Method**: Use USB Debug board to connect to LinuxBox, use command line tools to execute backup commands
@@ -90,11 +90,11 @@ supervisor setting backup
 
 - **Graphical Interface Method**: Restore backup function through the ​​3R-Installer.app application
 
-<img width="300" alt="b56b20e54da95ee9096d7b7f36b829d7" src="https://github.com/user-attachments/assets/f826a763-d910-4581-b2dc-267fcf3f0cac" />
+<img width="240" alt="b56b20e54da95ee9096d7b7f36b829d7" src="https://github.com/user-attachments/assets/f826a763-d910-4581-b2dc-267fcf3f0cac" />
 
-<img width="300" alt="a8b6c76a431c135a13a9edb623a6ee96" src="https://github.com/user-attachments/assets/27e1ef50-65f5-45f3-b4af-62c3c0cae177" />
+<img width="240" alt="a8b6c76a431c135a13a9edb623a6ee96" src="https://github.com/user-attachments/assets/27e1ef50-65f5-45f3-b4af-62c3c0cae177" />
 
-<img width="300" alt="c9d35c84b9535f6efb932800a6524180" src="https://github.com/user-attachments/assets/fd6e8f4f-9dfb-47b6-8adf-811a7b1fa5df" />
+<img width="240" alt="c9d35c84b9535f6efb932800a6524180" src="https://github.com/user-attachments/assets/fd6e8f4f-9dfb-47b6-8adf-811a7b1fa5df" />
 
 
 If there are multiple backup files in the USB drive, users can select the file that needs to be restored according to the timestamp

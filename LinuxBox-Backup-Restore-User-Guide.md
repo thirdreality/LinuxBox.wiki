@@ -73,11 +73,25 @@ supervisor setting backup
 7. **Prepare Installation Packages**
 - Put the .deb software packages that need to be installed into the `R3Install` directory of this USB device. The required deb files for installation can be obtained from `https://github.com/thirdreality/LinuxBox-Installer`
 
-- If you need to silently restore backed up content, you need to create an empty file named `.enable-restore` under `R3Backup`. This file will be automatically deleted after the restore is completed
-
 <img src="https://github.com/user-attachments/assets/d4d54b0b-8c25-4c62-96a0-e85d3c7cb6d3" width="20%">
 <img src="https://github.com/user-attachments/assets/7f7f31bf-f672-46ea-b702-8d420eb35b8c" width="20%">
 <img src="https://github.com/user-attachments/assets/60567cdf-5f89-4796-b1a9-f7cfffdd5047" width="20%">
+
+- If you need to silently restore backed up content, you need to create an empty file named `.enable-restore` under `R3Backup`. This file will be automatically deleted after the restore is completed
+
+```
+/mnt
+├── R3Backup
+│   ├── .enable-restore
+│   └── setting_20250819035544.tar.gz
+└── R3Install
+    ├── board_firmware_1.04.01.deb
+    ├── hacore_2025.6.6.deb
+    ├── hacore-config_2025.6.3.deb
+    ├── otbr-agent_2025.08.15.deb
+    ├── python3_3.13.3.deb
+    └── zigbee-mqtt_2.5.1.deb
+```
 
 ### Recovery Phase
 6. **Silent Restore Method**

@@ -48,6 +48,14 @@ cp: cannot stat '/root/github/LinuxBox/custom/*.deb': No such file or directory
         COMPRESS_OUTPUTIMAGE=sha,gpg,img INSTALL_HEADERS=no WIREGUARD=no
 ```
 
+
+**If an SSH key error occurs, you can use the following command:**
+
+```bash
+git config --global core.sshCommand "ssh -i /home/<user>/.ssh/id_rsa"
+```
+
+
 More usage please refer to [Armbian Document](https://docs.armbian.com/Developer-Guide_Overview/)
 
 

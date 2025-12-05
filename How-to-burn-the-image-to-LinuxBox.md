@@ -5,7 +5,7 @@
 
 
 * Download and extract the file [Aml_Burn_Tool.zip](https://github.com/thirdreality/HA-Box/releases/download/Assets/Aml_Burn_Tool.zip) 
-* If this is your first time using the tool, click on Setup_Aml_Burn_Tool_V3.1.0.exe to install necessary drivers.
+* If this is your first time using the tool, click on **Setup_Aml_Burn_Tool_V3.1.0.exe** to install necessary drivers.
 * Next, navigate to the v2 folder and run Aml_Burn_Tool.exe.
 
 

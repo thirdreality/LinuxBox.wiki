@@ -1,6 +1,11 @@
 # Zigbee Software Mode Switching Guide
 
-As everyone has discovered, the Third Reality team provides a quick installation method for zigbee2mqtt in the Linux Installer project. At the same time, we also provide the ability to switch between two different Zigbee software modes: ZHA and Z2M.
+As everyone has discovered, the Third Reality team provides a quick installation method for **zigbee2mqtt** in the Linux Installer project. At the same time, we also provide the ability to switch between two different Zigbee software modes: **ZHA and Z2M**.
+
+<img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/19f8bb4e-b3bf-4e9f-bcd8-1805a83cfe07" />
+< ----- >
+<img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/2bd1fdd2-f538-4d16-bf61-dfc761df5968" />
+
 
 ## 1. Zigbee Software Mode Introduction
 

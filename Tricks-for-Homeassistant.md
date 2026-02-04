@@ -15,8 +15,11 @@ The deb file is made by the ThirdReality dev team.
 
 You can download the deb file from [LinuxBox-Installer](https://github.com/thirdreality/LinuxBox-Installer)
 
-
-<img width="400" src="https://github.com/user-attachments/assets/24c034fc-f047-4de0-897a-d221f064f9df" />
+- python3_3.13.11.deb(3.13.11) [Download python3](https://github.com/thirdreality/LinuxBox-Installer/releases/download/2025.12.0/python3_3.13.11.deb)
+- hacore-config_2025.10.0.deb [Download hacore-config](https://github.com/thirdreality/LinuxBox-Installer/releases/download/2025.12.0/hacore-config_2025.10.0.deb)
+- hacore_2025.12.0.deb [Download hacore](https://github.com/thirdreality/LinuxBox-Installer/releases/download/2025.12.0/hacore_2025.12.0.deb)
+- otbr-agent_2025.08.25.deb [Download otbr-agent](https://github.com/thirdreality/LinuxBox-Installer/releases/download/2025.6.7/otbr-agent_2025.08.25.deb)
+- zigbee-mqtt_2.7.0-rc.deb [Download zigbee-mqtt](https://github.com/thirdreality/LinuxBox-Installer/releases/download/2025.12.0/zigbee-mqtt_2.7.0-rc.deb)  
 
 *(Note: May be updated in future versions)*
 <br>

@@ -199,6 +199,10 @@ Note: Adding Matter on Thread devices is relatively complex. The operations in t
 - In the app, go to `the top left menu → Setting → Device & Service → Thread → CONFIGURE → Click the exclamation mark on "Preferred network" ` → `COPY` the string next to "Active dataset TLVs:" for later use.
 <img width="360" alt="image" src="https://github.com/user-attachments/assets/8e3e746b-ba4e-41cf-8479-1b8e3ce71b00" />
 
+or Use command on the target Device:
+```
+ot-ctl dataset active -x
+```
 - In your browser, enter `http://<ip_address>:5580` to access the Python Matter Server.
 - In the Python Matter Server, click the "Commission node" button.
 - In the dialog, click "Commission new Thread device".

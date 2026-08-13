@@ -1,16 +1,16 @@
-This page show the procedure how to compile the source code of ThirdRealithy LinuxBox Dev edition:
+# How to Compile the Firmware
 
+This page shows the procedure to compile the source code of the ThirdReality LinuxBox Dev edition.
 
-
-## 1、download the source code from github
+## 1. Download the source code from GitHub
 
 Supported OS: Debian 12, Ubuntu 22.04
 
-`
+```bash
 git clone git@github.com:thirdreality/LinuxBox.git
-`
+```
 
-Here is the similiar log:
+Here is a similar log:
 
 ```
 Cloning into 'LinuxBox'...
@@ -21,11 +21,12 @@ Resolving deltas: 100% (56121/56121), done.
 Updating files: 100% (11012/11012), done.
 ```
 
-## 2、quick way to compile the source code
+## 2. Quick way to compile the source code
 
-`
-cd LinuxBox; ./make_armbian_for_hubv3.sh
-`
+```bash
+cd LinuxBox
+./make_armbian_for_hubv3.sh
+```
 
 Here is part of the compile log:
 
@@ -40,7 +41,7 @@ cp: cannot stat '/root/github/LinuxBox/custom/*.deb': No such file or directory
 ```
 
 
-## 3、custom way to compile the source code
+## 3. Custom way to compile the source code
 
 ```
 ./compile.sh hubv3-images BOARD=${board} BRANCH=current RELEASE=bookworm \
@@ -59,11 +60,11 @@ git config --global core.sshCommand "ssh -i /home/<user>/.ssh/id_rsa"
 More usage please refer to [Armbian Document](https://docs.armbian.com/Developer-Guide_Overview/)
 
 
-## 4、About the output image
+## 4. About the output image
 
-`
+```
 LinuxBox/output/images/*.burn.image
-`
+```
 
 ![image](https://github.com/user-attachments/assets/c1a84c4c-643e-41bc-ae1e-f34ada2cb460)
 

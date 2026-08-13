@@ -37,7 +37,7 @@ put them into the Folder **R3Install**
 <img width="400" src="https://github.com/user-attachments/assets/e1844f1b-61bc-4b98-bc8d-1ed9411f84e7" />
 
 
-## 1.4、When the led's color turn to back, the install procedure is finished.
+## 1.4、When the LED's color turns to black, the install procedure is finished.
 
 You can connect the LinuxBox to WIFI by 3R-Installer.app: [How-to-connect-the-Linuxbox-to-WIFI](https://github.com/thirdreality/LinuxBox/wiki/How-to-connect-the-Linuxbox-to-WIFI)
 

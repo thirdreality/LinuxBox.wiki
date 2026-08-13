@@ -102,13 +102,13 @@ supervisor setting backup
 ```
 
 ### Recovery Phase
-6. **Silent Restore Method**
+8. **Silent Restore Method**
 - After the LinuxBox system starts, insert the USB device containing backup data
 - If the USB drive is successfully recognized, the LED on Linuxbox will show in the form of slow green light flashing
 - The system will automatically detect backup files on the USB drive. If multiple backup files exist, it will select the latest one for restore operation
 - Wait for the system to complete application installation and configuration recovery. If the user previously configured valid WIFI, when the system completes restore, the LED usually shows in the form of steady blue light
 
-7. **Manual Restore Method**
+9. **Manual Restore Method**
 
 - **Graphical Interface Method**: Restore backup function through the ​​3R-Installer.app application
 

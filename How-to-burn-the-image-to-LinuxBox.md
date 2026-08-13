@@ -1,5 +1,4 @@
-# 1. preparation
-
+# 1. Preparation
 
 ## 1.1 Software: USB Burning tool
 
@@ -41,7 +40,7 @@
 <br>
 <img width="400" alt="1743479165272" src="https://github.com/user-attachments/assets/760e36a1-0042-4224-85aa-59ebdfd72ad7" />
 
-### b) USB burning cable
+### c) USB burning cable
 
 <img width="400" src="https://github.com/user-attachments/assets/f51e7015-2fb7-4d11-9524-bf884213aae3" />
 
@@ -62,7 +61,7 @@ Here is a pre-compiled image. If you don't have time to compile the image yourse
 [linuxbox-image-5.10.247.v1.14.01.21.img](https://assets.3reality.com/product/hubv3/Armbian_22.11.0-trunk_Trhubv3_bookworm_current_5.10.247.v1.14.01.21.img)
 
 
-## 2. Burning the image to LinuxBox
+# 2. Burning the image to LinuxBox
 
 2.1 Start the "USB burning tools" and import the downloaded image.
 
@@ -91,7 +90,7 @@ Here is a pre-compiled image. If you don't have time to compile the image yourse
 
 <img width="400" src="https://github.com/user-attachments/assets/0efa6449-5372-49e5-99c8-9311ed6ac877" />
 
-## 3. Flash the zigbee & thread board
+# 3. Flash the zigbee & thread board
 
 In general, LinuxBox devices are shipped with the zigbee & thread firmware pre-installed, so users `do not need` to worry about flashing this themselves.<br>
 

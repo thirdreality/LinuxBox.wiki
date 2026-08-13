@@ -23,10 +23,10 @@
 
 ### Application Guides
 - [Home Assistant](Tricks-for-Homeassistant) — Install HA, add Zigbee/Matter/Thread devices.
-  - [Install Home Assistant](Home-Assistant/Install-Home-Assistant)
-  - [Add a Zigbee Device](Home-Assistant/Add-Zigbee-Device)
-  - [Add a Matter over WiFi Device](Home-Assistant/Add-Matter-WiFi-Device)
-  - [Add a Matter over Thread Device](Home-Assistant/Add-Matter-Thread-Device)
+  - [Install Home Assistant](HA-Install-Home-Assistant)
+  - [Add a Zigbee Device](HA-Add-Zigbee-Device)
+  - [Add a Matter over WiFi Device](HA-Add-Matter-WiFi-Device)
+  - [Add a Matter over Thread Device](HA-Add-Matter-Thread-Device)
 - [ZHA & Z2M Mode Switching](Tricks-for-ZHA&Z2M) — Switch between ZHA and Zigbee2MQTT modes.
 
 ### Reference

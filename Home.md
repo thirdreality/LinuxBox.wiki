@@ -22,8 +22,12 @@
 - [Upgrade Software Quickly](How-to-upgrade-software-quickly) — Fast software upgrade workflow.
 
 ### Application Guides
-- [Tricks for Home Assistant](Tricks-for-Homeassistant) — Fast HA Core install, adding Zigbee/Matter/Thread devices.
-- [Tricks for ZHA & Z2M](Tricks-for-ZHA&Z2M) — Switch between ZHA and Zigbee2MQTT modes.
+- [Home Assistant](Tricks-for-Homeassistant) — Install HA, add Zigbee/Matter/Thread devices.
+  - [Install Home Assistant](Home-Assistant/Install-Home-Assistant)
+  - [Add a Zigbee Device](Home-Assistant/Add-Zigbee-Device)
+  - [Add a Matter over WiFi Device](Home-Assistant/Add-Matter-WiFi-Device)
+  - [Add a Matter over Thread Device](Home-Assistant/Add-Matter-Thread-Device)
+- [ZHA & Z2M Mode Switching](Tricks-for-ZHA&Z2M) — Switch between ZHA and Zigbee2MQTT modes.
 
 ### Reference
 - [FAQ](FAQ) — Default credentials, BLZ, boot troubleshooting, and more.

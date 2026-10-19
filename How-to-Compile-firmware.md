@@ -101,7 +101,7 @@ git config --global http.postBuffer 524288000
 
 ---
 
-## 3. Build the current line (`hubv3-6.6.y`, kernel 6.6.120)
+## 3. Build the current line (`hubv3-6.6.120`, kernel 6.6.120)
 
 `make-armbian-build-release.sh` is the release build script. It prepares `userpatches/`
 from `vendor.repo/`, runs the Armbian build, then converts the resulting `.img` into an
@@ -190,7 +190,7 @@ converter under `tools/Armbian_Convert`, and renames the result from `*.burn.img
 
 ## 5. Build output
 
-### Current line (`hubv3-6.6.y`)
+### Current line (`hubv3-6.6.120`)
 
 ```
 output/images/thirdreality_hubv3_armbian_24.11_bookworm_6.6.120_v2.14.01.50.burn.img.zip

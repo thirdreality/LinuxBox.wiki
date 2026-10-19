@@ -73,8 +73,8 @@ Updating files: 100% (11012/11012), done.
 Then check out the branch you want to build:
 
 ```bash
-# current line (kernel 6.6)
-git checkout hubv3-6.6.y
+# current line (kernel 6.6.120)
+git checkout hubv3-6.6.120
 
 # or the legacy line (kernel 5.10)
 git checkout hubv3

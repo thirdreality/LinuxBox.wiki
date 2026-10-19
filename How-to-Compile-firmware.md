@@ -9,7 +9,7 @@ maintained in parallel:
 
 | | Current line | Legacy line |
 |---|---|---|
-| Git branch | `hubv3-6.6.y` | `hubv3` |
+| Git branch | `hubv3-6.6.120` | `hubv3` |
 | Kernel | 6.6.120 (mainline stable) | 5.10.x (mainline stable) |
 | Armbian framework | 24.11 | 22.11 |
 | Userspace | Debian 12 `bookworm` | Debian 12 `bookworm` |
